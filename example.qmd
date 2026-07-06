@@ -1,0 +1,62 @@
+---
+title: "Remember Slide"
+subtitle: "Progressive recap slides for revealjs"
+format:
+  revealjs:
+    theme: simple
+    transition: slide
+    slide-number: true
+    incremental: false
+filters:
+  - remember-slide
+remember-slide:
+  title: "Key points to remember"
+  previous-opacity: 0.35
+  current-opacity: 1
+---
+
+## A Presentation Has a Working Memory
+
+Audiences can follow a careful argument, but every new slide asks them to carry one more idea.
+
+`remember-slide` turns selected slides into recurring recap slides that grow as the talk moves forward.
+
+## {.remember-slide}
+
+A recap slide should preserve the ideas that matter most, not every detail.
+
+## Let the Story Move
+
+Normal slides stay normal. They can introduce context, examples, diagrams, or transitions between recap moments.
+
+This slide is not transformed because it does not use the `.remember-slide` class.
+
+## {.remember-slide}
+
+The author writes a tiny marker slide, and the extension replaces it with a generated cumulative list.
+
+## Use Normal Markdown
+
+Remember items can include inline formatting that helps the point stay sharp.
+
+Use emphasis sparingly, prefer concrete wording, and make sure every recap item earns its place.
+
+## {.remember-slide}
+
+Inline markdown works: **bold**, *emphasis*, `code`, [links](https://quarto.org), and math such as $n + 1$.
+
+## Generated Content Can Join In
+
+Some workflows create Quarto content from templates or other tools. They may find a fenced Div marker easier to emit than a heading marker.
+
+::: {.remember-slide}
+Generated or templated content can add a recap item with the same cumulative behavior.
+:::
+
+## Finish With the Stack Visible
+
+By the end of the talk, each generated recap slide has shown the audience how the important points accumulated.
+
+The current point is emphasized, while earlier points remain visible but quieter.
+
+## Conclusion {.remember-slides}

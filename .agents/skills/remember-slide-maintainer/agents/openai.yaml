@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remember Slide Maintainer"
+  short_description: "Maintain the remember-slide Quarto extension"
+  default_prompt: "Use $remember-slide-maintainer to review and improve the remember-slide Quarto extension."
